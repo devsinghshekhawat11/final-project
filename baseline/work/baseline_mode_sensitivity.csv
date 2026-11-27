@@ -1,0 +1,19 @@
+method,mode,count,scale
+most frequent exact value (authors' method),0.5,292,RMS / 2
+values rounded to 3 decimals,0.5,292,RMS / 2
+values rounded to 2 decimals,0.47,333,RMS / 2
+histogram bin width 0.005 (bin centre),0.4675,300,RMS / 2
+histogram bin width 0.01 (bin centre),0.545,383,RMS / 2
+histogram bin width 0.02 (bin centre),0.51,645,RMS / 2
+histogram bin width 0.025 (bin centre),0.5125,789,RMS / 2
+histogram bin width 0.05 (bin centre),0.525,1431,RMS / 2
+histogram bin width 0.1 (bin centre),0.55,2457,RMS / 2
+most frequent exact value (authors' method),0.566946709514,292,RMS / observed max
+values rounded to 3 decimals,0.567,292,RMS / observed max
+values rounded to 2 decimals,0.53,333,RMS / observed max
+histogram bin width 0.005 (bin centre),0.5775,301,RMS / observed max
+histogram bin width 0.01 (bin centre),0.615,307,RMS / observed max
+histogram bin width 0.02 (bin centre),0.5700000000000001,593,RMS / observed max
+histogram bin width 0.025 (bin centre),0.6125,600,RMS / observed max
+histogram bin width 0.05 (bin centre),0.5750000000000001,1039,RMS / observed max
+histogram bin width 0.1 (bin centre),0.55,2023,RMS / observed max

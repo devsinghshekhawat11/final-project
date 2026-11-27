@@ -1,0 +1,26 @@
+combo,group,smallest_subtree_size,subtree_members,formed_at_height,joins_rest_at_height,joins_branch_of_size
+paper/V0,LinkedIn,1,LinkedIn,0.0,0.6105009173924213,88
+paper/V0,Turnkey+SK Telecom+Techbookfest,3,"SK Telecom, Techbookfest, Turnkey",0.5692662272999741,0.6001702112777824,85
+paper/V0,Binance+OneLog,2,"Binance, OneLog",0.5073651099934934,0.6031461041744257,18
+paper/V0,LGTM+Tailscale,2,"LGTM, Tailscale",0.43994134506405985,0.7982119876139789,109
+gower/V2,LinkedIn,1,LinkedIn,0.0,0.26179758513091844,21
+gower/V2,Turnkey+SK Telecom+Techbookfest,105,105 sites,0.33045916945373466,0.3964636921720255,4
+gower/V2,Binance+OneLog,2,"Binance, OneLog",0.22,0.2771064814814814,2
+gower/V2,LGTM+Tailscale,2,"LGTM, Tailscale",0.125,0.5063832934450206,109
+gower/V0,LinkedIn,1,LinkedIn,0.0,0.31300800197458994,89
+gower/V0,Turnkey+SK Telecom+Techbookfest,89,89 sites,0.3099079517258915,0.31300800197458994,1
+gower/V0,Binance+OneLog,2,"Binance, OneLog",0.22,0.32421861907156024,17
+gower/V0,LGTM+Tailscale,2,"LGTM, Tailscale",0.15789473684210525,0.5309711674933791,109
+paper/V2,LinkedIn,1,LinkedIn,0.0,0.5304095609465546,4
+paper/V2,Turnkey+SK Telecom+Techbookfest,105,105 sites,0.6534427013723066,0.7320131828750035,4
+paper/V2,Binance+OneLog,2,"Binance, OneLog",0.540531139753741,0.6119007648738255,2
+paper/V2,LGTM+Tailscale,2,"LGTM, Tailscale",0.41702882811414954,0.826599876556753,109
+paper/V0/109,LinkedIn,1,LinkedIn,0.0,0.650408847985353,88
+paper/V0/109,Turnkey+SK Telecom+Techbookfest,3,"SK Telecom, Techbookfest, Turnkey",0.6064786809438145,0.6394028323161274,85
+paper/V0/109,Binance+OneLog,2,"Binance, OneLog",0.540531139753741,0.6425732568240884,18
+gower/V2/109,LinkedIn,1,LinkedIn,0.0,0.26179758513091844,21
+gower/V2/109,Turnkey+SK Telecom+Techbookfest,105,105 sites,0.33045916945373466,0.3964636921720255,4
+gower/V2/109,Binance+OneLog,2,"Binance, OneLog",0.22,0.2771064814814814,2
+paper/V1/109,LinkedIn,1,LinkedIn,0.0,0.6240865168581752,11
+paper/V1/109,Turnkey+SK Telecom+Techbookfest,105,105 sites,0.6591697595904413,0.744394697800447,4
+paper/V1/109,Binance+OneLog,2,"Binance, OneLog",0.5564309342725156,0.6297853360660548,2

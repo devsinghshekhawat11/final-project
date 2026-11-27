@@ -1,0 +1,4 @@
+script,exit_code,stdout,last_stderr_line
+implementation-rates.py,0,Implementation rates calculated and exported!,
+cluster-analysis.py,1,,ModuleNotFoundError: No module named 'click'
+euclidean-distance.py,0,Hierarchical Clustering of Website Similarity Done! / Website Clusters exported to 'website_clusters.xlsx' / Ordered Heatmap of Pairwise Website Similarity Done!,

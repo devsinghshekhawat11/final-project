@@ -1,0 +1,15 @@
+﻿Quantity,Paper,"Reproduced (authors' method, V0)",Baseline (V1),Note
+Mean pairwise distance,0.57,0.5665,0.507 (÷2); 0.575 (÷ observed max),baseline = V1; paper scale shown for comparison
+Median pairwise distance,0.56,0.5650,0.510 (÷2); 0.579 (÷ observed max),
+Mode pairwise distance,0.55,0.5536,"0.500 (÷2, exact value); 0.567 (÷ observed max)",most frequent exact value; 0.01-bin histogram gives 0.545 (÷2): see mode sensitivity
+Normalisation constant,observed max,1.8064 → 1 (pair Free Tax USA–LGTM),2 (theoretical max of RMS on codes 1–3),constant scaling; partitions identical (tests)
+Number of clusters,3,3,k = 3 reported; data-selected k = 2,"selected by maximum silhouette, k = 2..10"
+Cluster sizes at k = 3,89/20/2,89/20/2,105/4/2,average linkage
+Cluster sizes at data-selected k,–,–,109/2,
+Largest-cluster share (%),80,80.2,94.6,'sites following similar practices'
+Silhouette at k = 3,not reported,0.204,0.217,scale-invariant
+Silhouette at data-selected k,not reported,–,0.316,
+"Table 3 average, Experimental",34,33.9,43.2,baseline excludes undefined (all-N/A) cells instead of counting them as 0
+Table 3 cells changed by rounding,math.ceil,12 of 84 cells +1 vs half-up,round-half-up on exact rate,see p1_rounding_check.csv
+F22 failure rate (%),21,20.7 (of 111),21 of all 111; 37 of 62 with an app,two denominators
+Table 2 values reproduced,28 factors,28/28,see Table B2,half-up = half-even here (no .5 ties)

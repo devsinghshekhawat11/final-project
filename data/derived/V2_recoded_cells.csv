@@ -1,0 +1,77 @@
+site,factor,old,new,rule
+LGTM,F25,0,1,F24 non-match -> F25-F28 N/A->1
+Papermark,F25,0,1,F24 non-match -> F25-F28 N/A->1
+Tailscale,F25,0,1,F24 non-match -> F25-F28 N/A->1
+LGTM,F26,0,1,F24 non-match -> F25-F28 N/A->1
+Papermark,F26,0,1,F24 non-match -> F25-F28 N/A->1
+Tailscale,F26,0,1,F24 non-match -> F25-F28 N/A->1
+LGTM,F27,0,1,F24 non-match -> F25-F28 N/A->1
+Papermark,F27,0,1,F24 non-match -> F25-F28 N/A->1
+Tailscale,F27,0,1,F24 non-match -> F25-F28 N/A->1
+LGTM,F28,0,1,F24 non-match -> F25-F28 N/A->1
+Papermark,F28,0,1,F24 non-match -> F25-F28 N/A->1
+Tailscale,F28,0,1,F24 non-match -> F25-F28 N/A->1
+Hard Wax,F15,0,1,"F23 non-match -> F15,F16 N/A->1"
+LGTM,F15,0,1,"F23 non-match -> F15,F16 N/A->1"
+Marketcircle,F15,0,1,"F23 non-match -> F15,F16 N/A->1"
+Papermark,F15,0,1,"F23 non-match -> F15,F16 N/A->1"
+Best Buy,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+Hard Wax,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+Hyatt,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+LGTM,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+Lnk,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+Marketcircle,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+Papermark,F16,0,1,"F23 non-match -> F15,F16 N/A->1"
+Adobe,F16,0,1,F15 non-match -> F16 N/A->1
+Amazon,F16,0,1,F15 non-match -> F16 N/A->1
+Authgear,F16,0,1,F15 non-match -> F16 N/A->1
+Binance,F16,0,1,F15 non-match -> F16 N/A->1
+Bitwarden,F16,0,1,F15 non-match -> F16 N/A->1
+Canva,F16,0,1,F15 non-match -> F16 N/A->1
+Cash App,F16,0,1,F15 non-match -> F16 N/A->1
+Cloze,F16,0,1,F15 non-match -> F16 N/A->1
+Corbado,F16,0,1,F15 non-match -> F16 N/A->1
+Crowdin,F16,0,1,F15 non-match -> F16 N/A->1
+Dinero,F16,0,1,F15 non-match -> F16 N/A->1
+Ebay,F16,0,1,F15 non-match -> F16 N/A->1
+Esl Gaming,F16,0,1,F15 non-match -> F16 N/A->1
+Fastmail,F16,0,1,F15 non-match -> F16 N/A->1
+FormX,F16,0,1,F15 non-match -> F16 N/A->1
+Free Tax USA,F16,0,1,F15 non-match -> F16 N/A->1
+FusionAuth,F16,0,1,F15 non-match -> F16 N/A->1
+Glauca Digital,F16,0,1,F15 non-match -> F16 N/A->1
+Heexy,F16,0,1,F15 non-match -> F16 N/A->1
+Horizon,F16,0,1,F15 non-match -> F16 N/A->1
+Kayak,F16,0,1,F15 non-match -> F16 N/A->1
+Klemn,F16,0,1,F15 non-match -> F16 N/A->1
+Konami,F16,0,1,F15 non-match -> F16 N/A->1
+Link,F16,0,1,F15 non-match -> F16 N/A->1
+LinkedIn,F16,0,1,F15 non-match -> F16 N/A->1
+Lowes,F16,0,1,F15 non-match -> F16 N/A->1
+Luno,F16,0,1,F15 non-match -> F16 N/A->1
+Marshmallow,F16,0,1,F15 non-match -> F16 N/A->1
+Migros,F16,0,1,F15 non-match -> F16 N/A->1
+Minter,F16,0,1,F15 non-match -> F16 N/A->1
+Money Forward,F16,0,1,F15 non-match -> F16 N/A->1
+Mysites,F16,0,1,F15 non-match -> F16 N/A->1
+Netfiles,F16,0,1,F15 non-match -> F16 N/A->1
+Nintendo,F16,0,1,F15 non-match -> F16 N/A->1
+OneLog,F16,0,1,F15 non-match -> F16 N/A->1
+PayPal,F16,0,1,F15 non-match -> F16 N/A->1
+PlayStation,F16,0,1,F15 non-match -> F16 N/A->1
+Porkbun,F16,0,1,F15 non-match -> F16 N/A->1
+Roblox,F16,0,1,F15 non-match -> F16 N/A->1
+Shop,F16,0,1,F15 non-match -> F16 N/A->1
+Shopify,F16,0,1,F15 non-match -> F16 N/A->1
+SK Telecom,F16,0,1,F15 non-match -> F16 N/A->1
+Stall-Frei,F16,0,1,F15 non-match -> F16 N/A->1
+Sumup,F16,0,1,F15 non-match -> F16 N/A->1
+Target,F16,0,1,F15 non-match -> F16 N/A->1
+Techbookfest,F16,0,1,F15 non-match -> F16 N/A->1
+Turnkey,F16,0,1,F15 non-match -> F16 N/A->1
+Uber,F16,0,1,F15 non-match -> F16 N/A->1
+Visma,F16,0,1,F15 non-match -> F16 N/A->1
+Webull,F16,0,1,F15 non-match -> F16 N/A->1
+Yahoo,F16,0,1,F15 non-match -> F16 N/A->1
+Zitadel,F16,0,1,F15 non-match -> F16 N/A->1
+Zoho,F16,0,1,F15 non-match -> F16 N/A->1

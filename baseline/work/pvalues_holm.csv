@@ -1,0 +1,93 @@
+phase,source,test,p,n_perm,p_holm,below_0.05_raw,below_0.05_holm,min_attainable_p
+1,tables/t3a_observed_vs_null.csv,marginal null: normalised_mean,0.000999000999000999,1000,0.0919080919080919,True,False,0.000999000999000999
+1,tables/t3a_observed_vs_null.csv,marginal null: raw_mean,0.000999000999000999,1000,0.0919080919080919,True,False,0.000999000999000999
+1,tables/t3a_observed_vs_null.csv,marginal null: raw_mean_sq,0.000999000999000999,1000,0.0919080919080919,True,False,0.000999000999000999
+1,tables/t3a_observed_vs_null.csv,marginal null: max,0.000999000999000999,1000,0.0919080919080919,True,False,0.000999000999000999
+1,tables/t4e_permutation_null_silhouette.csv,paper/V0: silhouette at k=2 (best k),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V0: silhouette at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V0: max silhouette over k=2..10 (null also maximised),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V2: silhouette at k=2 (best k),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V2: silhouette at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V2: max silhouette over k=2..10 (null also maximised),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V0: silhouette at k=2 (best k),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V0: silhouette at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V0: max silhouette over k=2..10 (null also maximised),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V2: silhouette at k=2 (best k),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V2: silhouette at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V2: max silhouette over k=2..10 (null also maximised),0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V0/109: silhouette at k=2 (best k),0.027944111776447105,500,0.9600798403193612,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V0/109: silhouette at k=3,0.013972055888223553,500,0.6287425149700598,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V0/109: max silhouette over k=2..10 (null also maximised),0.027944111776447105,500,0.9600798403193612,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V2/109: silhouette at k=2 (best k),0.029940119760479042,500,0.9600798403193612,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V2/109: silhouette at k=3,0.1377245508982036,500,1.0,False,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,gower/V2/109: max silhouette over k=2..10 (null also maximised),0.029940119760479042,500,0.9600798403193612,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V1/109: silhouette at k=2 (best k),0.023952095808383235,500,0.9580838323353293,True,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V1/109: silhouette at k=3,0.13373253493013973,500,1.0,False,False,0.001996007984031936
+1,tables/t4e_permutation_null_silhouette.csv,paper/V1/109: max silhouette over k=2..10 (null also maximised),0.023952095808383235,500,0.9580838323353293,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S1a: marginal null of mean distance,0.023952095808383235,500,0.9580838323353293,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S1b: marginal null of mean distance,0.5449101796407185,500,1.0,False,False,0.001996007984031936
+2,work/sens_metrics.csv,S1c: marginal null of mean distance,0.9680638722554891,500,1.0,False,False,0.001996007984031936
+2,work/sens_metrics.csv,S2: marginal null of mean distance,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S3: marginal null of mean distance,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S4-full: marginal null of mean distance,0.0658682634730539,500,1.0,False,False,0.001996007984031936
+2,work/sens_metrics.csv,S4-non: marginal null of mean distance,0.0499001996007984,500,1.0,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S5-V0: marginal null of mean distance,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S5-merge: marginal null of mean distance,0.005988023952095809,500,0.28742514970059885,True,False,0.001996007984031936
+2,work/sens_metrics.csv,S6-V2: marginal null of mean distance,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1a (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1a (all sites): silhouette null at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1a (without LGTM/Tailscale): silhouette null at k=2,0.021956087824351298,500,0.9221556886227545,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1a (without LGTM/Tailscale): silhouette null at k=3,0.10379241516966067,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1b (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1b (all sites): silhouette null at k=3,0.03792415169660679,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1b (without LGTM/Tailscale): silhouette null at k=2,0.6526946107784432,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1b (without LGTM/Tailscale): silhouette null at k=3,0.48902195608782434,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1c (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1c (all sites): silhouette null at k=3,0.06387225548902195,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1c (without LGTM/Tailscale): silhouette null at k=2,0.7365269461077845,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1c (without LGTM/Tailscale): silhouette null at k=3,0.7265469061876247,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S2 (all sites): silhouette null at k=2,0.031936127744510975,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S2 (all sites): silhouette null at k=3,0.1217564870259481,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S3 (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S3 (all sites): silhouette null at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S3 (without LGTM/Tailscale): silhouette null at k=2,0.013972055888223553,500,0.6287425149700598,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S3 (without LGTM/Tailscale): silhouette null at k=3,0.08982035928143713,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-full (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-full (all sites): silhouette null at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-full (without LGTM/Tailscale): silhouette null at k=2,0.02594810379241517,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-full (without LGTM/Tailscale): silhouette null at k=3,0.05389221556886228,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-non (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-non (all sites): silhouette null at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-non (without LGTM/Tailscale): silhouette null at k=2,0.03992015968063872,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-non (without LGTM/Tailscale): silhouette null at k=3,0.03792415169660679,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-V0 (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-V0 (all sites): silhouette null at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-V0 (without LGTM/Tailscale): silhouette null at k=2,0.02594810379241517,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-V0 (without LGTM/Tailscale): silhouette null at k=3,0.011976047904191617,500,0.5508982035928144,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-merge (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-merge (all sites): silhouette null at k=3,0.007984031936127744,500,0.37524950099800397,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-merge (without LGTM/Tailscale): silhouette null at k=2,0.32335329341317365,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-merge (without LGTM/Tailscale): silhouette null at k=3,0.20359281437125748,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S6-V2 (all sites): silhouette null at k=2,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S6-V2 (all sites): silhouette null at k=3,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S6-V2 (without LGTM/Tailscale): silhouette null at k=2,0.02594810379241517,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S6-V2 (without LGTM/Tailscale): silhouette null at k=3,0.21357285429141717,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1a (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1a (without LGTM/Tailscale): silhouette null maximised over k,0.021956087824351298,500,0.9221556886227545,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1b (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1b (without LGTM/Tailscale): silhouette null maximised over k,0.6526946107784432,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1c (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S1c (without LGTM/Tailscale): silhouette null maximised over k,0.7365269461077845,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S2 (all sites): silhouette null maximised over k,0.031936127744510975,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S3 (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S3 (without LGTM/Tailscale): silhouette null maximised over k,0.013972055888223553,500,0.6287425149700598,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-full (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-full (without LGTM/Tailscale): silhouette null maximised over k,0.02594810379241517,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-non (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S4-non (without LGTM/Tailscale): silhouette null maximised over k,0.03992015968063872,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-V0 (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-V0 (without LGTM/Tailscale): silhouette null maximised over k,0.02594810379241517,500,0.9600798403193612,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-merge (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S5-merge (without LGTM/Tailscale): silhouette null maximised over k,0.32335329341317365,500,1.0,False,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S6-V2 (all sites): silhouette null maximised over k,0.001996007984031936,500,0.17564870259481036,True,False,0.001996007984031936
+2,work/sens_cluster_validation.csv,S6-V2 (without LGTM/Tailscale): silhouette null maximised over k,0.02594810379241517,500,0.9600798403193612,True,False,0.001996007984031936

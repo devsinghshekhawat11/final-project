@@ -1,0 +1,12 @@
+condition,description
+S1a,"Baseline: V1, rule-exception cells as coded, RMS/2"
+S1b,Rule-exception cells recoded to follow the stated rule
+S1c,The 6 rule-exception sites excluded (n = 105)
+S2,LGTM and Tailscale excluded from every analysis (n = 109)
+S3,Gower distance (theoretical ranges) instead of RMS
+S4-full,Partial matches merged into full (2 -> 3)
+S4-non,Partial matches merged into non-match (2 -> 1)
+S5-V0,Original 28 factors (V0)
+S5-merge,"V1-merge-only: F09+F10 merged, F20/F21 as coded"
+S6-V2,V2: structural N/A coded as non-match
+S7,Holm correction across all Phase 1 and Phase 2 p-values

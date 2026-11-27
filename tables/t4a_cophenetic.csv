@@ -1,0 +1,29 @@
+combo,linkage,cophenetic_r,note
+paper/V0,average,0.7616226897237709,
+paper/V0,complete,0.7028021780787982,
+paper/V0,single,0.6755781200675374,
+paper/V0,ward(MDS),0.5841923205909483,Ward on classical-MDS coords; negative-eigenvalue share 0.033
+gower/V2,average,0.6941555629422003,
+gower/V2,complete,0.5626683143482669,
+gower/V2,single,0.6062655166008546,
+gower/V2,ward(MDS),0.39585604066019986,Ward on classical-MDS coords; negative-eigenvalue share 0.275
+gower/V0,average,0.7592052859742104,
+gower/V0,complete,0.6952670155248971,
+gower/V0,single,0.6872530813343366,
+gower/V0,ward(MDS),0.6071850361017308,Ward on classical-MDS coords; negative-eigenvalue share 0.282
+paper/V2,average,0.7007590543597009,
+paper/V2,complete,0.6121067534832725,
+paper/V2,single,0.6074588695958149,
+paper/V2,ward(MDS),0.44669808532830435,Ward on classical-MDS coords; negative-eigenvalue share 0.025
+paper/V0/109,average,0.722509327244991,
+paper/V0/109,complete,0.6753176165362886,
+paper/V0/109,single,0.6211494211203064,
+paper/V0/109,ward(MDS),0.6233376352601452,Ward on classical-MDS coords; negative-eigenvalue share 0.032
+gower/V2/109,average,0.6183368927528211,
+gower/V2/109,complete,0.5080830631762235,
+gower/V2/109,single,0.497377211923476,
+gower/V2/109,ward(MDS),0.42195998783748107,Ward on classical-MDS coords; negative-eigenvalue share 0.279
+paper/V1/109,average,0.6738931361520033,
+paper/V1/109,complete,0.4471690816353983,
+paper/V1/109,single,0.5654923156369851,
+paper/V1/109,ward(MDS),0.45083335769797084,Ward on classical-MDS coords; negative-eigenvalue share 0.034

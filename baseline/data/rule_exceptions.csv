@@ -1,0 +1,12 @@
+site,factor,code,rule_factor,rule_factor_code,departure
+Binance,F20,1,F10,1,"F10 = 1 (not supported) but F20 coded 1, not partial (2)"
+Cash App,F20,1,F10,1,"F10 = 1 (not supported) but F20 coded 1, not partial (2)"
+Lowes,F20,1,F10,1,"F10 = 1 (not supported) but F20 coded 1, not partial (2)"
+Minter,F20,2,F10,3,F20 coded partial (2) although F10 = 3 (supported)
+OneLog,F20,1,F10,1,"F10 = 1 (not supported) but F20 coded 1, not partial (2)"
+Binance,F21,1,F09,1,"F09 = 1 (not supported) but F21 coded 1, not partial (2)"
+Cash App,F21,1,F09,1,"F09 = 1 (not supported) but F21 coded 1, not partial (2)"
+Crowdin,F21,2,F09,3,F21 coded partial (2) although F09 = 3 (supported)
+Lowes,F21,1,F09,1,"F09 = 1 (not supported) but F21 coded 1, not partial (2)"
+Minter,F21,2,F09,3,F21 coded partial (2) although F09 = 3 (supported)
+OneLog,F21,1,F09,1,"F09 = 1 (not supported) but F21 coded 1, not partial (2)"

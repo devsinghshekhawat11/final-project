@@ -1,0 +1,4 @@
+pair,n,both,neither,only_F14,only_F27,only_F16,only_F13,only_F26
+notify on setup (F14) vs on deletion (F27),108,68,14,20.0,6.0,,,
+notify on setup (F14) vs on update (F16),51,24,5,19.0,,3.0,,
+re-auth before setup (F13) vs before deletion (F26),108,26,70,,,,6.0,6.0

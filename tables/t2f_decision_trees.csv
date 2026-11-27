@@ -1,0 +1,4 @@
+max_depth,train_accuracy,LOO_accuracy,n_misclassified_train
+1,0.9819819819819819,0.9819819819819819,2
+2,1.0,1.0,0
+3,1.0,1.0,0

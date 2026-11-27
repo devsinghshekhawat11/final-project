@@ -1,0 +1,11 @@
+id,conclusion,S1a,S1b,S1c,S2,S3,S4-full,S4-non,S5-V0,S5-merge,S6-V2,S7
+C1,F09 and F10 are coded identically for every site,holds,holds,holds,holds,holds,holds,holds,holds,holds,holds,n/a
+C2,Mean pairwise distance is within 2% of its marginals-only (column-shuffle) expectation,holds,holds,holds,holds,holds,holds,holds,holds,holds,holds,holds
+C3,"k = 3 is not supported: not the silhouette-selected k, and silhouette at k = 3 < 0.25",holds,holds,holds,holds,weakens,holds,holds,holds,holds,holds,n/a
+C4,LGTM and Tailscale are outliers (two most distant sites; isolated by the k = 2 split),holds,holds,holds,n/a,holds,holds,holds,holds,holds,holds,n/a
+C5,No robust cluster structure among the remaining sites (no solution passes all five validation criteria),holds,holds,holds,holds,weakens,holds,holds,weakens,holds,holds,holds
+C6,No small split (≤ 5 sites) passes validation among the remaining sites,fails,holds,holds,fails,fails,fails,fails,holds,holds,fails,holds
+C7,The paper's Selective cluster is not recovered at k = 3 (best Jaccard < 0.75),holds,holds,holds,holds,holds,holds,holds,fails,holds,holds,n/a
+C8,High current agreement (≥ 0.80) on every widely implemented factor (≥ 90% full match in the baseline),holds,holds,holds,holds,holds,holds,holds,fails,fails,holds,n/a
+C9,Supporting features split the sites: every factor with baseline agreement ≤ 0.60 stays ≤ 0.65,holds,holds,holds,holds,holds,holds,weakens,holds,holds,holds,n/a
+C10,Baseline mean distance (RMS/2) changes by at most 0.02,holds,holds,holds,holds,n/a,holds,holds,holds,holds,holds,n/a

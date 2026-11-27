@@ -1,0 +1,13 @@
+k,pair,ari
+2,average vs complete,1.0
+2,average vs single,1.0
+2,average vs ward_on_mds,-0.0036215679410909847
+2,complete vs single,1.0
+2,complete vs ward_on_mds,-0.0036215679410909847
+2,single vs ward_on_mds,-0.0036215679410909847
+3,average vs complete,0.06905971436787117
+3,average vs single,0.6450350359208695
+3,average vs ward_on_mds,0.04669754518671946
+3,complete vs single,0.06549791029384788
+3,complete vs ward_on_mds,0.10598513940404442
+3,single vs ward_on_mds,0.01469189870264485

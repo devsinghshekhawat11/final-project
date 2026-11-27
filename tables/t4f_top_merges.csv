@@ -1,0 +1,57 @@
+combo,height,size_a,size_b,smaller_side
+paper/V0,0.7982119876139789,2,109,"LGTM, Tailscale"
+paper/V0,0.6502000279621378,20,89,20 sites
+paper/V0,0.6105009173924213,1,88,LinkedIn
+paper/V0,0.6031461041744257,2,18,"Binance, OneLog"
+paper/V0,0.6001702112777824,85,3,"SK Telecom, Techbookfest, Turnkey"
+paper/V0,0.569738857469905,1,17,Webull
+paper/V0,0.5692662272999741,1,2,Turnkey
+paper/V0,0.5598621775158744,12,5,"Cash App, Link, Lowes, Shop, Syncfusion"
+gower/V2,0.5063832934450206,2,109,"LGTM, Tailscale"
+gower/V2,0.3964636921720255,4,105,"Binance, Cash App, Lowes, OneLog"
+gower/V2,0.33045916945373466,1,104,SK Telecom
+gower/V2,0.2903346314931681,22,82,22 sites
+gower/V2,0.2771064814814814,2,2,"Cash App, Lowes"
+gower/V2,0.2725533084692816,43,39,39 sites
+gower/V2,0.2649892898596602,9,30,9 sites
+gower/V2,0.26179758513091844,1,21,LinkedIn
+gower/V0,0.5309711674933791,2,109,"LGTM, Tailscale"
+gower/V0,0.37227831410798745,90,19,19 sites
+gower/V0,0.32421861907156024,2,17,"Binance, OneLog"
+gower/V0,0.31300800197458994,1,89,LinkedIn
+gower/V0,0.3099079517258915,2,87,"SK Telecom, Techbookfest"
+gower/V0,0.2985720894745663,2,85,"Netfiles, Webull"
+gower/V0,0.27219378380610265,12,5,"Cash App, Link, Lowes, Shop, Syncfusion"
+gower/V0,0.2621843376521414,62,23,23 sites
+paper/V2,0.826599876556753,2,109,"LGTM, Tailscale"
+paper/V2,0.7320131828750035,4,105,"Binance, Cash App, Lowes, OneLog"
+paper/V2,0.6534427013723066,1,104,SK Telecom
+paper/V2,0.6119058128087121,60,44,44 sites
+paper/V2,0.6119007648738255,2,2,"Cash App, Lowes"
+paper/V2,0.6050107791405396,27,17,17 sites
+paper/V2,0.6018883362157017,15,45,15 sites
+paper/V2,0.5944772903813688,6,39,"Corbado, Hanko.io, Hard Wax, Passage, Porkbun, Station Drivers"
+paper/V0/109,0.692703055964561,20,89,20 sites
+paper/V0/109,0.650408847985353,1,88,LinkedIn
+paper/V0/109,0.6425732568240884,2,18,"Binance, OneLog"
+paper/V0/109,0.6394028323161274,85,3,"SK Telecom, Techbookfest, Turnkey"
+paper/V0/109,0.6069822065497396,1,17,Webull
+paper/V0/109,0.6064786809438145,1,2,Turnkey
+paper/V0/109,0.5964598963487019,12,5,"Cash App, Link, Lowes, Shop, Syncfusion"
+paper/V0/109,0.5860755114044859,18,67,18 sites
+gower/V2/109,0.3964636921720255,4,105,"Binance, Cash App, Lowes, OneLog"
+gower/V2/109,0.33045916945373466,1,104,SK Telecom
+gower/V2/109,0.2903346314931681,22,82,22 sites
+gower/V2/109,0.2771064814814814,2,2,"Cash App, Lowes"
+gower/V2/109,0.2725533084692816,43,39,39 sites
+gower/V2/109,0.2649892898596602,9,30,9 sites
+gower/V2/109,0.26179758513091844,1,21,LinkedIn
+gower/V2/109,0.25641260162601626,2,41,"Shop, Techbookfest"
+paper/V1/109,0.744394697800447,4,105,"Binance, Cash App, Lowes, OneLog"
+paper/V1/109,0.6591697595904413,3,102,"Shop, SK Telecom, Techbookfest"
+paper/V1/109,0.6323440192655192,90,12,12 sites
+paper/V1/109,0.6297853360660548,2,2,"Cash App, Lowes"
+paper/V1/109,0.6240865168581752,1,11,LinkedIn
+paper/V1/109,0.6238823902727813,1,2,SK Telecom
+paper/V1/109,0.6083792489622777,26,64,26 sites
+paper/V1/109,0.5952658342355889,6,58,"Corbado, Hanko.io, Hard Wax, Passage, Porkbun, Station Drivers"

@@ -1,0 +1,13 @@
+# environments (rebuild from requirements-lock.txt / requirements-authors-lock.txt)
+.venv/
+.venv_authors/
+__pycache__/
+.pytest_cache/
+
+# regenerated scratch output
+build/
+paper/preview/
+build_*log.txt
+
+# the original SOUPS paper PDF (third-party copyright; cite it instead of redistributing)
+soups2026-ramat.pdf

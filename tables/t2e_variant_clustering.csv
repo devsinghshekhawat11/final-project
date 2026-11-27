@@ -1,0 +1,5 @@
+variant,n_factors,sizes_k3,ARI_vs_paper,best_jaccard_with_Selective,n_sites_relabelled,relabelled_sites
+V0,28,"[89, 20, 2]",1.0,1.0,0,
+V1,27,"[105, 4, 2]",0.3292463036422647,0.2,16,"Best Buy, Free Tax USA, Konami, Link, Lnk, Marketcircle, Marshmallow, Money Forward, Nintendo, PayPal, Pixiv, Shop, Sumup, Syncfusion, Target, Webull"
+V1b,25,"[107, 2, 2]",0.23715896966925773,0.1651376146788991,18,"Best Buy, Cash App, Free Tax USA, Konami, Link, Lnk, Lowes, Marketcircle, Marshmallow, Money Forward, Nintendo, PayPal, Pixiv, Shop, Sumup, Syncfusion, Target, Webull"
+V1c,24,"[108, 2, 1]",0.12442713896833328,0.18518518518518517,20,"Best Buy, Binance, Cash App, Free Tax USA, Konami, Link, Lnk, Lowes, Marketcircle, Marshmallow, Money Forward, Nintendo, OneLog, PayPal, Pixiv, Shop, Sumup, Syncfusion, Target, Webull"

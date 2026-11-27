@@ -1,0 +1,140 @@
+table,group,factor,numerator,denominator,exact_pct,half_up,half_even,exact_tie,rules_differ,published,published_rule,published_equals_half_up
+"Table 2 (V0, all sites)",all,F01,100,111,90.09009009009009,90.0,90.0,False,False,90.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F02,40,111,36.03603603603604,36.0,36.0,False,False,36.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F03,48,111,43.24324324324324,43.0,43.0,False,False,43.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F04,57,111,51.35135135135135,51.0,51.0,False,False,51.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F05,103,111,92.7927927927928,93.0,93.0,False,False,93.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F06,28,111,25.225225225225223,25.0,25.0,False,False,25.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F07,2,27,7.4074074074074066,7.0,7.0,False,False,7.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F08,108,111,97.2972972972973,97.0,97.0,False,False,97.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F09,91,111,81.98198198198197,82.0,82.0,False,False,82.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F10,91,111,81.98198198198197,82.0,82.0,False,False,82.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F11,3,87,3.4482758620689653,3.0,3.0,False,False,3.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F12,105,111,94.5945945945946,95.0,95.0,False,False,95.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F13,33,111,29.72972972972973,30.0,30.0,False,False,30.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F14,89,111,80.18018018018019,80.0,80.0,False,False,80.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F15,50,107,46.728971962616825,47.0,47.0,False,False,47.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F16,27,51,52.94117647058824,53.0,53.0,False,False,53.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F17,93,111,83.78378378378379,84.0,84.0,False,False,84.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F18,47,111,42.34234234234234,42.0,42.0,False,False,42.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F19,109,111,98.1981981981982,98.0,98.0,False,False,98.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F20,107,111,96.3963963963964,96.0,96.0,False,False,96.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F21,107,111,96.3963963963964,96.0,96.0,False,False,96.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F22,39,62,62.903225806451616,63.0,63.0,False,False,63.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F23,103,111,92.7927927927928,93.0,93.0,False,False,93.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F24,108,111,97.2972972972973,97.0,97.0,False,False,97.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F25,25,108,23.14814814814815,23.0,23.0,False,False,23.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F26,32,108,29.629629629629626,30.0,30.0,False,False,30.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F27,74,108,68.51851851851852,69.0,69.0,False,False,69.0,round() on float = half-even,True
+"Table 2 (V0, all sites)",all,F28,96,106,90.56603773584906,91.0,91.0,False,False,91.0,round() on float = half-even,True
+"Table 3 (V0, paper clusters)",Standard,F01,82,89,92.13483146067416,92.0,92.0,False,False,93.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F02,32,89,35.95505617977528,36.0,36.0,False,False,36.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F03,44,89,49.43820224719101,49.0,49.0,False,False,50.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F04,44,89,49.43820224719101,49.0,49.0,False,False,50.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F05,82,89,92.13483146067416,92.0,92.0,False,False,93.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F06,24,89,26.96629213483146,27.0,27.0,False,False,27.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F07,1,22,4.545454545454546,5.0,5.0,False,False,5.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F08,89,89,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F09,89,89,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F10,89,89,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F11,2,70,2.857142857142857,3.0,3.0,False,False,3.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F12,88,89,98.87640449438202,99.0,99.0,False,False,99.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F13,27,89,30.337078651685395,30.0,30.0,False,False,31.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F14,71,89,79.7752808988764,80.0,80.0,False,False,80.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F15,48,87,55.172413793103445,55.0,55.0,False,False,56.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F16,26,48,54.166666666666664,54.0,54.0,False,False,55.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F17,78,89,87.64044943820225,88.0,88.0,False,False,88.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F18,35,89,39.325842696629216,39.0,39.0,False,False,40.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F19,88,89,98.87640449438202,99.0,99.0,False,False,99.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F20,89,89,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F21,89,89,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F22,33,49,67.3469387755102,67.0,67.0,False,False,68.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F23,86,89,96.62921348314607,97.0,97.0,False,False,97.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F24,88,89,98.87640449438202,99.0,99.0,False,False,99.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F25,18,88,20.454545454545457,20.0,20.0,False,False,21.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F26,29,88,32.95454545454545,33.0,33.0,False,False,33.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Standard,F27,59,88,67.04545454545455,67.0,67.0,False,False,68.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Standard,F28,79,87,90.80459770114942,91.0,91.0,False,False,91.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F01,18,20,90.0,90.0,90.0,False,False,90.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F02,7,20,35.0,35.0,35.0,False,False,35.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F03,4,20,20.0,20.0,20.0,False,False,20.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F04,13,20,65.0,65.0,65.0,False,False,65.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F05,19,20,95.0,95.0,95.0,False,False,95.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F06,2,20,10.0,10.0,10.0,False,False,10.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F07,1,5,20.0,20.0,20.0,False,False,20.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F08,19,20,95.0,95.0,95.0,False,False,95.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F09,0,20,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F10,0,20,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F11,1,17,5.88235294117647,6.0,6.0,False,False,6.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F12,17,20,85.0,85.0,85.0,False,False,85.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F13,5,20,25.0,25.0,25.0,False,False,25.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F14,18,20,90.0,90.0,90.0,False,False,90.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F15,2,19,10.526315789473683,11.0,11.0,False,False,11.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F16,1,2,50.0,50.0,50.0,False,False,50.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F17,13,20,65.0,65.0,65.0,False,False,65.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F18,12,20,60.0,60.0,60.0,False,False,60.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F19,20,20,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F20,16,20,80.0,80.0,80.0,False,False,80.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F21,16,20,80.0,80.0,80.0,False,False,80.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F22,5,12,41.66666666666667,42.0,42.0,False,False,42.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F23,17,20,85.0,85.0,85.0,False,False,85.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F24,20,20,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F25,7,20,35.0,35.0,35.0,False,False,35.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F26,3,20,15.0,15.0,15.0,False,False,15.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F27,15,20,75.0,75.0,75.0,False,False,75.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Selective,F28,17,19,89.47368421052632,89.0,89.0,False,False,90.0,math.ceil,False
+"Table 3 (V0, paper clusters)",Experimental,F01,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F02,1,2,50.0,50.0,50.0,False,False,50.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F03,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F04,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F05,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F06,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F07,0,0,,,,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F08,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F09,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F10,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F11,0,0,,,,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F12,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F13,1,2,50.0,50.0,50.0,False,False,50.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F14,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F15,0,1,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F16,0,1,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F17,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F18,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F19,1,2,50.0,50.0,50.0,False,False,50.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F20,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F21,2,2,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F22,1,1,100.0,100.0,100.0,False,False,100.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F23,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F24,0,2,0.0,0.0,0.0,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F25,0,0,,,,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F26,0,0,,,,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F27,0,0,,,,False,False,0.0,math.ceil,True
+"Table 3 (V0, paper clusters)",Experimental,F28,0,0,,,,False,False,0.0,math.ceil,True
+"Baseline B2 (V1, all sites)",all,F01,100,111,90.09009009009009,90.0,90.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F02,40,111,36.03603603603604,36.0,36.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F03,48,111,43.24324324324324,43.0,43.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F04,57,111,51.35135135135135,51.0,51.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F05,103,111,92.7927927927928,93.0,93.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F06,28,111,25.225225225225223,25.0,25.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F07,2,27,7.4074074074074066,7.0,7.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F08,108,111,97.2972972972973,97.0,97.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F09_F10,91,111,81.98198198198197,82.0,82.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F11,3,87,3.4482758620689653,3.0,3.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F12,105,111,94.5945945945946,95.0,95.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F13,33,111,29.72972972972973,30.0,30.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F14,89,111,80.18018018018019,80.0,80.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F15,50,107,46.728971962616825,47.0,47.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F16,27,51,52.94117647058824,53.0,53.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F17,93,111,83.78378378378379,84.0,84.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F18,47,111,42.34234234234234,42.0,42.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F19,109,111,98.1981981981982,98.0,98.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F20,107,111,96.3963963963964,96.0,96.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F21,107,111,96.3963963963964,96.0,96.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F22,39,62,62.903225806451616,63.0,63.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F23,103,111,92.7927927927928,93.0,93.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F24,108,111,97.2972972972973,97.0,97.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F25,25,108,23.14814814814815,23.0,23.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F26,32,108,29.629629629629626,30.0,30.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F27,74,108,68.51851851851852,69.0,69.0,False,False,,,
+"Baseline B2 (V1, all sites)",all,F28,96,106,90.56603773584906,91.0,91.0,False,False,,,

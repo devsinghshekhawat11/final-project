@@ -1,0 +1,13 @@
+cluster,definition,value,paper
+1,mean of ceil'd script values (all 28),67.21428571428571,67
+1,mean of exact rates (defined factors only),66.84829479198554,67
+1,"mean of exact rates, undefined=0",66.84829479198554,67
+1,mean of paper's printed values,67.21428571428571,67
+2,mean of ceil'd script values (all 28),54.42857142857143,54
+2,mean of exact rates (defined factors only),54.37675070028011,54
+2,"mean of exact rates, undefined=0",54.37675070028011,54
+2,mean of paper's printed values,54.42857142857143,54
+3,mean of ceil'd script values (all 28),33.92857142857143,34
+3,mean of exact rates (defined factors only),43.18181818181818,34
+3,"mean of exact rates, undefined=0",33.92857142857143,34
+3,mean of paper's printed values,33.92857142857143,34
